@@ -1,0 +1,22 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local configuration and secrets
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pem
+local.properties
+service-account*.json
+
+# Build and temporary output
+build/
+dist/
+tmp/
+*.log
