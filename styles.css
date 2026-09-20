@@ -725,14 +725,99 @@ p {
 
 .integration-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
 }
 
-.integration-card--proxmox .integration-mark { border-color: rgba(255, 139, 49, 0.3); background: rgba(255, 139, 49, 0.09); color: var(--orange); }
-.integration-card--portainer .integration-mark { border-color: rgba(52, 200, 255, 0.3); background: rgba(52, 200, 255, 0.09); color: var(--cyan); }
-.integration-card--pihole .integration-mark { border-color: rgba(255, 93, 108, 0.3); background: rgba(255, 93, 108, 0.09); color: var(--red); }
-.integration-card--jellyfin .integration-mark { border-color: rgba(168, 113, 255, 0.3); background: rgba(168, 113, 255, 0.09); color: var(--purple); }
+.integration-card {
+  display: flex;
+  min-height: 235px;
+  flex-direction: column;
+}
+
+.integration-logo {
+  display: grid;
+  width: 3.75rem;
+  height: 3.75rem;
+  margin-bottom: 1.3rem;
+  padding: 0.65rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.integration-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.integration-card h3 { margin-bottom: 0.65rem; }
+.integration-card p { margin-top: auto; }
+
+.capability-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.capability-card {
+  display: grid;
+  min-width: 0;
+  padding: clamp(1.35rem, 3vw, 1.8rem);
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(18, 33, 42, 0.78), rgba(8, 17, 23, 0.9));
+}
+
+.capability-card .card-icon { margin-bottom: 0; }
+.capability-card h3 { margin-bottom: 0.55rem; }
+.capability-card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+.pro-panel {
+  display: grid;
+  padding: clamp(2rem, 6vw, 4.5rem);
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 7vw, 5rem);
+  border: 1px solid rgba(83, 220, 165, 0.3);
+  border-radius: 30px;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(82, 227, 151, 0.11), transparent 20rem),
+    linear-gradient(145deg, rgba(15, 32, 40, 0.96), rgba(6, 14, 19, 0.98));
+  box-shadow: var(--shadow);
+}
+
+.pro-panel h2 { margin-bottom: 0; }
+.pro-panel h3 { margin-bottom: 0.7rem; }
+.pro-panel p { color: #c2cfcc; }
+.pro-panel p:last-child { margin-bottom: 0; }
+
+.faq-section { padding-top: 0; }
+
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.faq-list details {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: rgba(11, 23, 30, 0.8);
+}
+
+.faq-list summary {
+  padding: 1.15rem 1.3rem;
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 750;
+}
+
+.faq-list details[open] summary { border-bottom: 1px solid var(--border); }
+.faq-list p { margin: 0; padding: 1.15rem 1.3rem 1.3rem; color: var(--muted); }
 
 .use-case-grid {
   display: grid;
@@ -890,11 +975,14 @@ p {
   .image-frame--hero { transform: none; }
   .benefit-grid,
   .integration-grid,
+  .capability-grid,
+  .pro-panel,
   .use-case-grid,
   .footer-grid { grid-template-columns: 1fr; }
   .footer-links { justify-content: flex-start; }
   .footer-bottom { align-items: flex-start; flex-direction: column; gap: 0.8rem; }
   .footer-bottom span:last-child { text-align: left; }
+  .integration-card { min-height: 0; }
 }
 
 @media (max-width: 390px) {

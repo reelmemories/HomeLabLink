@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HomeLabLink – Android Homelab Dashboard for Proxmox, Portainer &amp; Self-Hosted Services</title>
-  <meta name="description" content="Monitor Proxmox, Portainer, Pi-hole, Jellyfin and UPS systems from one Android homelab dashboard designed for self-hosters and home server users anywhere.">
+  <title>HomeLabLink – Android Homelab Dashboard &amp; Server Monitor</title>
+  <meta name="description" content="Monitor servers, containers, NAS systems, media services, DNS and UPS devices from one Android homelab dashboard with alerts, analytics and controls.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://reelmemories.github.io/HomeLabLink/">
   <link rel="icon" type="image/png" href="assets/homelablink.png">
@@ -14,16 +14,16 @@
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="HomeLabLink">
-  <meta property="og:title" content="HomeLabLink – Android Homelab Dashboard">
-  <meta property="og:description" content="Monitor Proxmox, Portainer, Pi-hole, Jellyfin and UPS systems from one Android dashboard for your self-hosted stack.">
+  <meta property="og:title" content="HomeLabLink – Your Homelab, One Android Dashboard">
+  <meta property="og:description" content="Monitor health, alerts, analytics and supported management actions across your self-hosted infrastructure from Android.">
   <meta property="og:url" content="https://reelmemories.github.io/HomeLabLink/">
   <meta property="og:image" content="https://reelmemories.github.io/HomeLabLink/assets/images/homelablink-hero.webp">
   <meta property="og:image:width" content="1672">
   <meta property="og:image:height" content="941">
   <meta property="og:image:alt" content="HomeLabLink Android dashboards for Proxmox, Portainer, Pi-hole, Jellyfin and UPS monitoring">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="HomeLabLink – Android Homelab Dashboard">
-  <meta name="twitter:description" content="Monitor Proxmox, Portainer, Pi-hole, Jellyfin and UPS systems from one Android homelab dashboard.">
+  <meta name="twitter:title" content="HomeLabLink – Your Homelab, One Android Dashboard">
+  <meta name="twitter:description" content="Monitor home servers, containers, storage, media, DNS and UPS systems from one Android app.">
   <meta name="twitter:image" content="https://reelmemories.github.io/HomeLabLink/assets/images/homelablink-hero.webp">
   <meta name="twitter:image:alt" content="HomeLabLink Android dashboards for self-hosted services">
   <script type="application/ld+json">
@@ -33,8 +33,9 @@
     "name": "HomeLabLink",
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Android",
-    "description": "An Android homelab dashboard for monitoring Proxmox, Portainer, Pi-hole, Jellyfin, UPS systems and other self-hosted services.",
+    "description": "An Android homelab dashboard for monitoring supported servers, containers, storage, media, DNS, smart-home and UPS services with alerts and historical analytics.",
     "url": "https://reelmemories.github.io/HomeLabLink/",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.reelmemories.homelablink",
     "image": "https://reelmemories.github.io/HomeLabLink/assets/images/homelablink-hero.webp",
     "publisher": {"@type": "Organization", "name": "Reel Memories"}
   }
@@ -46,9 +47,8 @@
     <div class="wide-shell nav-shell">
       <a class="brand" href="./" aria-label="HomeLabLink home"><img src="assets/homelablink.png" alt="" width="1063" height="1013"><strong><span>HomeLab</span>Link</strong></a>
       <nav class="desktop-nav" aria-label="Primary navigation"><a href="#features">Features</a><a href="#integrations">Integrations</a><a href="privacy/">Privacy</a></nav>
-      <!-- TODO: Replace the placeholder href when the HomeLabLink Google Play URL is available. -->
-      <a class="button button--small" href="#download" aria-label="Get HomeLabLink on Google Play; listing coming soon">Get the App</a>
-      <details class="mobile-nav"><summary aria-label="Open navigation">Menu</summary><nav aria-label="Mobile navigation"><a href="#features">Features</a><a href="#integrations">Integrations</a><a href="privacy/">Privacy</a><a href="#download">Get the App</a></nav></details>
+      <a class="button button--small" href="https://play.google.com/store/apps/details?id=com.reelmemories.homelablink">Get the App</a>
+      <details class="mobile-nav"><summary aria-label="Open navigation">Menu</summary><nav aria-label="Mobile navigation"><a href="#features">Features</a><a href="#integrations">Integrations</a><a href="privacy/">Privacy</a><a href="https://play.google.com/store/apps/details?id=com.reelmemories.homelablink">Get the App</a></nav></details>
     </div>
   </header>
 
@@ -58,14 +58,12 @@
       <div class="wide-shell hero-grid">
         <div class="hero-copy">
           <span class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Built for Android and self-hosters</span>
-          <h1>Android Homelab Dashboard for <span class="gradient-text">Proxmox, Portainer and More</span></h1>
-          <p>HomeLabLink brings monitoring and management information from your self-hosted services into one mobile dashboard. Check Proxmox, Portainer, Pi-hole, Jellyfin and UPS status from Android without jumping between separate web interfaces.</p>
+          <h1>Your homelab, <span class="gradient-text">one Android dashboard</span></h1>
+          <p>Monitor health, alerts, analytics and common administrative actions across your self-hosted infrastructure. HomeLabLink keeps servers, containers, NAS systems, media services, DNS and UPS information in one mobile view.</p>
           <div class="hero-actions">
-            <!-- TODO: Replace the placeholder href when the HomeLabLink Google Play URL is available. -->
-            <a class="button" href="#download" aria-label="Get HomeLabLink on Google Play; listing coming soon">Get HomeLabLink on Google Play</a>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.reelmemories.homelablink">Get HomeLabLink on Google Play</a>
             <a class="button button--secondary" href="#integrations">Explore Integrations</a>
           </div>
-          <p class="availability-note">Google Play listing link coming soon.</p>
         </div>
         <div class="hero-visual"><div class="image-frame image-frame--hero"><img src="assets/images/homelablink-hero.webp" width="1672" height="941" alt="HomeLabLink Android dashboards showing Proxmox, Portainer, Pi-hole, Jellyfin and UPS status" fetchpriority="high" decoding="async"></div></div>
       </div>
@@ -73,54 +71,93 @@
 
     <section class="section" id="features">
       <div class="wide-shell">
-        <div class="section-heading section-heading--center"><span class="eyebrow">One connected view</span><h2>Your homelab, in your pocket</h2><p>One Android dashboard for checking the self-hosted platforms and infrastructure that keep your homelab running.</p></div>
+        <div class="section-heading section-heading--center"><span class="eyebrow">One connected view</span><h2>Stop jumping between dashboards</h2><p>See what is healthy, offline or needs attention across the supported services that keep your homelab running.</p></div>
         <div class="benefit-grid">
-          <article class="info-card"><span class="card-icon" aria-hidden="true">01</span><h3>Unified dashboard</h3><p>Bring supported services into one clear mobile view instead of opening several separate dashboards.</p></article>
-          <article class="info-card"><span class="card-icon" aria-hidden="true">02</span><h3>Health and status</h3><p>See the service state, resource details and attention indicators exposed by your configured connectors.</p></article>
-          <article class="info-card"><span class="card-icon" aria-hidden="true">03</span><h3>Mobile access</h3><p>Check key homelab information through an interface designed for an Android phone.</p></article>
-          <article class="info-card"><span class="card-icon" aria-hidden="true">04</span><h3>Built for self-hosters</h3><p>Keep visibility across virtualization, containers, DNS filtering, media and power infrastructure.</p></article>
+          <article class="info-card"><span class="card-icon" aria-hidden="true">01</span><h3>Unified dashboard</h3><p>Monitor multiple self-hosted services in one Android app instead of opening each vendor dashboard.</p></article>
+          <article class="info-card"><span class="card-icon" aria-hidden="true">02</span><h3>Health and alerts</h3><p>Separate connection problems from health warnings and receive meaningful alerts and recovery notifications.</p></article>
+          <article class="info-card"><span class="card-icon" aria-hidden="true">03</span><h3>History and analytics</h3><p>Review incidents, availability context and connector metrics across 24-hour, 7-day and 30-day views.</p></article>
+          <article class="info-card"><span class="card-icon" aria-hidden="true">04</span><h3>Useful mobile actions</h3><p>Handle supported common tasks from your phone, then open the native web UI when deeper configuration is needed.</p></article>
         </div>
       </div>
     </section>
 
     <section class="section section--panel integration-showcase--proxmox">
       <div class="wide-shell showcase-grid">
-        <div class="showcase-copy"><span class="eyebrow eyebrow--orange">Proxmox visibility</span><h2>Monitor Proxmox from Android</h2><p>Use HomeLabLink as a focused Proxmox homelab dashboard for cluster overview, node and guest visibility, and the health information you want close at hand.</p><ul class="feature-list"><li>Cluster, node and guest status</li><li>CPU and memory usage</li><li>Storage usage and capacity visibility</li><li>Uptime and health information</li></ul><p class="context-copy">For users looking for a Proxmox Android app, HomeLabLink provides Proxmox monitoring from Android alongside the rest of a supported self-hosted stack.</p></div>
+        <div class="showcase-copy"><span class="eyebrow eyebrow--orange">Proxmox visibility and control</span><h2>Monitor Proxmox from Android</h2><p>HomeLabLink gives you a fast mobile view into your Proxmox homelab. Check cluster and node status, CPU, memory and storage usage, and see the health and running or stopped state of virtual machines and LXC containers.</p><ul class="feature-list"><li>Monitor cluster and node health</li><li>View CPU, memory and storage usage</li><li>See running and stopped VMs and LXC containers</li><li>Start, stop and restart guests from Android</li><li>Check important environment details without opening the full Proxmox UI</li></ul><p class="context-copy">As a focused Proxmox Android app and Proxmox mobile dashboard, HomeLabLink makes Proxmox VM monitoring and Proxmox container monitoring easier from a phone. It supports common guest actions, but does not replace the full Proxmox web interface.</p></div>
         <figure class="image-frame"><img src="assets/images/homelablink-proxmox.webp" width="1672" height="941" alt="HomeLabLink Proxmox Android dashboard with cluster, node, guest, CPU, memory and storage views" loading="lazy" decoding="async"></figure>
       </div>
     </section>
 
     <section class="section integration-showcase--portainer">
       <div class="wide-shell showcase-grid showcase-grid--reverse">
-        <div class="showcase-copy"><span class="eyebrow eyebrow--cyan">Container visibility</span><h2>Monitor Portainer from Android</h2><p>View Portainer environments and container status from a mobile dashboard that keeps online, offline, running and stopped states easy to scan.</p><ul class="feature-list"><li>Environment overview and connection state</li><li>Running and stopped container counts</li><li>Online, offline and attention indicators</li><li>Quick access to container details</li></ul><p class="context-copy">HomeLabLink offers practical Portainer monitoring and Docker container visibility from Android while keeping other supported homelab services in the same app.</p></div>
+        <div class="showcase-copy"><span class="eyebrow eyebrow--cyan">Container visibility and control</span><h2>Monitor Portainer from Android</h2><p>HomeLabLink gives you a mobile view of connected Portainer and Docker environments, including online, offline, health and attention states. Review container counts and individual running or stopped containers alongside image, volume and network information.</p><ul class="feature-list"><li>View connected Portainer environments</li><li>Spot offline or unhealthy environments</li><li>Monitor running and stopped containers</li><li>Start, stop and restart containers from Android</li><li>View container, image, volume and network information</li></ul><p class="context-copy">For anyone looking for a Portainer Android app or Portainer mobile dashboard, HomeLabLink provides Docker container monitoring on Android and common container actions without requiring the full Portainer web dashboard.</p></div>
         <figure class="image-frame"><img src="assets/images/homelablink-portainer.webp" width="1672" height="941" alt="HomeLabLink Portainer Android dashboard showing environments and running, stopped and offline container status" loading="lazy" decoding="async"></figure>
       </div>
     </section>
 
     <section class="section section--panel" id="integrations">
       <div class="wide-shell">
-        <div class="section-heading"><span class="eyebrow">Supported connections</span><h2>Bring key homelab services together</h2><p>HomeLabLink connects to supported platforms you configure on your own network. Available information depends on each service and connector.</p></div>
+        <div class="section-heading"><span class="eyebrow">Supported connections</span><h2>Connect the services you already run</h2><p>Bring virtualization, containers, storage, media, uptime, DNS and power monitoring into one Android homelab dashboard. Available information depends on each configured service and connector.</p></div>
         <div class="integration-grid">
-          <article class="integration-card integration-card--proxmox"><span class="integration-mark" aria-hidden="true">PX</span><h3>Proxmox</h3><p>Cluster, node, guest and resource visibility for your virtualization environment.</p></article>
-          <article class="integration-card integration-card--portainer"><span class="integration-mark" aria-hidden="true">PT</span><h3>Portainer</h3><p>Environment and container status, including running, stopped and offline states.</p></article>
-          <article class="integration-card integration-card--pihole"><span class="integration-mark" aria-hidden="true">PH</span><h3>Pi-hole</h3><p>DNS filtering status and activity information from your configured Pi-hole service.</p></article>
-          <article class="integration-card integration-card--jellyfin"><span class="integration-mark" aria-hidden="true">JF</span><h3>Jellyfin</h3><p>Server health, active stream and media library visibility for your Jellyfin instance.</p></article>
-          <article class="integration-card integration-card--ups"><span class="integration-mark" aria-hidden="true">UPS</span><h3>UPS monitoring</h3><p>Battery, runtime, load and power status for supported UPS connections.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/proxmox.svg" alt="" loading="lazy"></div><h3>Proxmox</h3><p>Monitor clusters, nodes, virtual machines, LXC containers and resource usage, with common guest controls.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/portainer.svg" alt="" loading="lazy"></div><h3>Portainer</h3><p>View environments and containers, check status, and perform common container actions.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/pi-hole.svg" alt="" loading="lazy"></div><h3>Pi-hole</h3><p>Review blocking status, query statistics, clients and block rate, with supported blocking and domain controls.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/Jellyfin.svg" alt="" loading="lazy"></div><h3>Jellyfin</h3><p>Monitor server health, libraries, active streams and transcoding sessions.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/Home_Assistant.svg" alt="" loading="lazy"></div><h3>Home Assistant</h3><p>View instance health and entity availability, with supported controls from Android.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/sonarr.svg" alt="" loading="lazy"></div><h3>Sonarr</h3><p>Review series, download queue, missing episodes and health, with supported monitoring controls and RSS sync.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/radarr.svg" alt="" loading="lazy"></div><h3>Radarr</h3><p>Review movies, download queue, missing content and health, with supported monitoring controls and RSS sync.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/plex.svg" alt="" loading="lazy"></div><h3>Plex</h3><p>Monitor Plex Media Server health, libraries, active sessions and transcodes.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/nut.svg" alt="" loading="lazy"></div><h3>NUT / UPS</h3><p>View UPS state, battery, load, runtime and power information through Network UPS Tools.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/truenas.svg" alt="" loading="lazy"></div><h3>TrueNAS</h3><p>Monitor system health, resources, pools, datasets, apps and VMs, with supported management actions.</p></article>
+          <article class="integration-card"><div class="integration-logo"><img src="assets/images/unraid.svg" alt="" loading="lazy"></div><h3>Unraid</h3><p>Track server health, array status, storage, Docker containers and VMs, with supported management actions.</p></article>
         </div>
       </div>
     </section>
 
+    <section class="section" id="monitoring">
+      <div class="wide-shell">
+        <div class="section-heading"><span class="eyebrow">More than a status screen</span><h2>Health, alerts and history that make sense</h2><p>Know what is unavailable, what is unhealthy and what has recovered without constantly checking individual dashboards.</p></div>
+        <div class="capability-grid">
+          <article class="capability-card"><span class="card-icon" aria-hidden="true">AL</span><div><h3>Meaningful homelab alerts</h3><p>HomeLabLink separates connectivity from service health, supports alert thresholds and sends recovery notifications when monitored conditions return to normal.</p></div></article>
+          <article class="capability-card"><span class="card-icon" aria-hidden="true">HX</span><div><h3>Historical health and analytics</h3><p>Move beyond current status with 24-hour, 7-day and 30-day history, incident context, availability trends and connector-specific metric history.</p></div></article>
+          <article class="capability-card"><span class="card-icon" aria-hidden="true">WD</span><div><h3>Android home-screen widgets</h3><p>Keep important homelab information visible from your home screen for a quicker view of the services you care about.</p></div></article>
+          <article class="capability-card"><span class="card-icon" aria-hidden="true">DC</span><div><h3>Local discovery and manual setup</h3><p>Discover supported services on your local network or add servers manually when you already know where they are.</p></div></article>
+          <article class="capability-card"><span class="card-icon" aria-hidden="true">TL</span><div><h3>Timeline and activity</h3><p>Review health changes, incidents and relevant activity together so a warning has useful operational context.</p></div></article>
+          <article class="capability-card"><span class="card-icon" aria-hidden="true">BK</span><div><h3>Backup and restore</h3><p>Back up and restore app configuration, with optional encrypted credential backup when you choose to include sensitive connection details.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--panel" id="management">
+      <div class="content-shell pro-panel">
+        <div><span class="eyebrow">Mobile operational companion</span><h2>Monitor for free. Manage with Pro.</h2><p>Use HomeLabLink for quick visibility, alerts and historical context. Pro adds supported remote-management controls for common tasks across compatible connectors.</p></div>
+        <div><h3>Common actions without the dashboard detour</h3><p>Start, stop or restart supported Proxmox guests and Portainer containers, use available connector controls, or jump directly to a vendor’s web interface when you need deeper configuration.</p><p class="context-copy">HomeLabLink complements native administration tools; it does not try to replace them.</p></div>
+      </div>
+    </section>
+
     <section class="section use-case-section">
-      <div class="content-shell use-case-grid"><div><span class="eyebrow">Designed for the stack you run</span><h2>One Android dashboard for your self-hosted stack</h2></div><div><p>Homelab users and self-hosters often run several independent platforms: a Proxmox cluster for virtual machines, Portainer for Docker containers, Pi-hole for DNS filtering, Jellyfin for media and a UPS for power protection.</p><p>HomeLabLink gives home server users a consolidated place to check supported services without opening each web dashboard separately. It is a mobile companion for the systems you operate—not a hosted service and not an official client produced by those third-party projects.</p></div></div>
+      <div class="content-shell use-case-grid"><div><span class="eyebrow">Designed for the stack you run</span><h2>One Android dashboard for your self-hosted stack</h2></div><div><p>Homelab users and self-hosters often run several independent platforms: Proxmox for virtual machines and LXC containers, Portainer for Docker containers, Pi-hole for DNS filtering, media services, storage servers, uptime monitors and a UPS for power protection.</p><p>HomeLabLink brings self-hosted monitoring and useful management controls into a consolidated home server monitoring experience on Android. It is a mobile companion for supported systems you operate—not a hosted service, a replacement for their full administration interfaces, or an official client produced by those third-party projects.</p></div></div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="content-shell">
+        <div class="section-heading"><span class="eyebrow">Frequently asked questions</span><h2>HomeLabLink at a glance</h2></div>
+        <div class="faq-list">
+          <details><summary>What can I monitor with HomeLabLink?</summary><p>HomeLabLink supports Proxmox, Portainer, Home Assistant, Pi-hole, Jellyfin, Sonarr, Radarr, Plex, Network UPS Tools, TrueNAS and Unraid. Each connector surfaces information relevant to that service, from server health and storage to containers, media activity, DNS statistics and UPS runtime.</p></details>
+          <details><summary>Can I manage my homelab from Android?</summary><p>HomeLabLink supports common administrative actions for compatible connectors, including guest and container controls. Pro remote-management features are designed for routine tasks; deeper configuration remains available through each service’s native web interface.</p></details>
+          <details><summary>Does HomeLabLink show historical server health?</summary><p>Yes. Historical analytics include 24-hour, 7-day and 30-day views, health over time, incidents, availability context and connector-specific metrics where supported.</p></details>
+          <details><summary>Do I have to discover services automatically?</summary><p>No. HomeLabLink supports local network discovery as well as manual server entry, giving you control over how connectors are added.</p></details>
+        </div>
+      </div>
     </section>
 
     <section class="section final-cta" id="download">
-      <div class="content-shell cta-panel"><img src="assets/homelablink.png" width="1063" height="1013" alt="" loading="lazy" decoding="async"><span class="eyebrow">Android companion for self-hosters</span><h2>Take your homelab with you</h2><p>Keep supported Proxmox, Portainer, Pi-hole, Jellyfin and UPS information in one HomeLabLink dashboard on Android.</p><!-- TODO: Replace the placeholder href when the HomeLabLink Google Play URL is available. --><a class="button" href="#download" aria-label="Get HomeLabLink on Google Play; listing coming soon">Get HomeLabLink on Google Play</a><p class="availability-note">Google Play listing link coming soon.</p></div>
+      <div class="content-shell cta-panel"><img src="assets/homelablink.png" width="1063" height="1013" alt="" loading="lazy" decoding="async"><span class="eyebrow">Android companion for self-hosters</span><h2>Take your homelab with you</h2><p>Keep supported virtualization, containers, DNS, media, storage, uptime and UPS information in one HomeLabLink dashboard on Android.</p><a class="button" href="https://play.google.com/store/apps/details?id=com.reelmemories.homelablink">Get HomeLabLink on Google Play</a></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wide-shell footer-grid"><div><a class="brand" href="./" aria-label="HomeLabLink home"><img src="assets/homelablink.png" alt="" width="1063" height="1013" loading="lazy" decoding="async"><strong><span>HomeLab</span>Link</strong></a><p>Android visibility for supported homelab and self-hosted services.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="./">Home</a><a href="privacy/">Privacy Policy</a><a href="#download">Google Play</a><a href="mailto:reelmemories1987@gmail.com">Contact</a></nav></div>
+    <div class="wide-shell footer-grid"><div><a class="brand" href="./" aria-label="HomeLabLink home"><img src="assets/homelablink.png" alt="" width="1063" height="1013" loading="lazy" decoding="async"><strong><span>HomeLab</span>Link</strong></a><p>Android visibility for supported homelab and self-hosted services.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="./">Home</a><a href="privacy/">Privacy Policy</a><a href="https://play.google.com/store/apps/details?id=com.reelmemories.homelablink">Google Play</a><a href="mailto:reelmemories1987@gmail.com">Contact</a></nav></div>
     <div class="wide-shell footer-bottom"><span>&copy; 2026 HomeLabLink by Reel Memories.</span><span>Product names and trademarks are property of their respective owners. HomeLabLink is not affiliated with or endorsed by these projects.</span></div>
   </footer>
 </body>
